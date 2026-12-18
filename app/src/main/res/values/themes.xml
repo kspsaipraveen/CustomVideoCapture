@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.VideoCapture" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item><item name="colorOnPrimary">@color/on_primary</item>
+        <item name="android:windowLightStatusBar">true</item><item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@null</item><item name="android:fontFamily">sans</item>
+        <item name="colorSurface">@color/surface</item>
+    </style>
+    <style name="CameraButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minWidth">48dp</item><item name="android:minHeight">48dp</item>
+        <item name="android:textColor">@color/white</item><item name="backgroundTint">@color/control_surface</item>
+        <item name="android:paddingHorizontal">12dp</item><item name="cornerRadius">24dp</item><item name="iconTint">@color/white</item>
+        <item name="android:layout_marginHorizontal">4dp</item>
+    </style>
+    <style name="DarkText"><item name="android:textColor">@color/white</item><item name="android:textSize">14sp</item></style>
+    <style name="Shape.Thumbnail" parent="ShapeAppearance.Material3.Corner.Medium"><item name="cornerSize">16dp</item></style>
+</resources>

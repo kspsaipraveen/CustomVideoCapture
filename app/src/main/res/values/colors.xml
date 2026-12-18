@@ -1,0 +1,7 @@
+<resources>
+    <color name="primary">#4758D6</color><color name="on_primary">#FFFFFF</color>
+    <color name="surface">#F5F6FC</color><color name="ink">#18203B</color>
+    <color name="muted">#65708A</color><color name="camera_background">#080B12</color>
+    <color name="record_red">#ED4962</color><color name="control_surface">#D91A2030</color>
+    <color name="white">#FFFFFF</color>
+</resources>
